@@ -26,7 +26,7 @@ carworkshop-daa-inf203/
 ## How to Reproduce Results
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/rakamaelandy/carworkshop-daa-inf203.git
+   git clone https://github.com/maelandy/carworkshop-daa-inf203.git
    cd carworkshop-daa-inf203
    ```
 2. **Run the baseline verification and test suite (`TC-01` to `TC-06`):**
