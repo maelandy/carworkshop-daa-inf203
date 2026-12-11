@@ -7,7 +7,7 @@ Queue Scheduling (INF203)Implementation and empirical performance evaluation of 
 ├── benchmark_results.csv       # Raw benchmark execution statistics across 4 input scales
 ├── test_results.csv            # Functional, boundary, and regression test evidence (TC-01 to TC-06)
 └── README.md                   # Repository documentation and reproduction guide
-Environment & RequirementsLanguage: Python 3.11+ (tested on Python 3.11.8, Windows 11 Pro 64-bit)External Dependencies: None. All core algorithms are implemented from scratch using only Python standard libraries (collections.deque, time, random, csv, json).How to Reproduce ResultsClone the repository:git clone https://github.com/rakamaelandy/carworkshop-daa-inf203.git
+Environment & RequirementsLanguage: Python 3.11+ (tested on Python 3.11.8, Windows 11 Pro 64-bit)External Dependencies: None. All core algorithms are implemented from scratch using only Python standard libraries (collections.deque, time, random, csv, json).How to Reproduce ResultsClone the repository:git clone https://github.com/maelandy/carworkshop-daa-inf203.git
 cd carworkshop-daa-inf203
 Run the baseline verification and test suite (TC-01 to TC-06):python carworkshop_daa.py
 Run the 30-repetition runtime benchmark (V/n = 10, 50, 100, 500 with E = 4V):python benchmark.py
